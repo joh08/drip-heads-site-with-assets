@@ -2,6 +2,133 @@
 <html>
 <head><title>DripHeads Placeholder</title></head>
 <body>
-<p>This is the placeholder index.html. Replace with the full HTML from the canvas document.</p>
+<p><!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Drip Heads</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        color: #333;
+        line-height: 1.6;
+      }
+      header {
+        background-color: #fff;
+        border-bottom: 1px solid #eee;
+        padding: 1rem;
+        text-align: center;
+      }
+      header img {
+        height: 50px;
+      }
+      .hero {
+        position: relative;
+        width: 100%;
+        height: 60vh;
+        background: url("./hero-1.jpg") no-repeat center/cover;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
+      }
+      .hero h1 {
+        font-size: 2.5rem;
+        margin: 0;
+      }
+      .content {
+        max-width: 900px;
+        margin: 2rem auto;
+        padding: 0 1rem;
+      }
+      .product-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 1rem;
+      }
+      .product {
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        overflow: hidden;
+        text-align: center;
+        padding: 1rem;
+        background-color: #fafafa;
+      }
+      .product img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 6px;
+      }
+      footer {
+        margin-top: 2rem;
+        padding: 2rem 1rem;
+        background-color: #f2f2f2;
+        text-align: center;
+        font-size: 0.9rem;
+        color: #666;
+      }
+      @media (max-width: 600px) {
+        .hero {
+          height: 40vh;
+        }
+        .hero h1 {
+          font-size: 1.8rem;
+        }
+        .product img {
+          height: 150px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <img src="./logo-placeholder.png" alt="Drip Heads Logo" />
+    </header>
+
+    <section class="hero">
+      <h1>Welcome to Drip Heads</h1>
+    </section>
+
+    <main class="content">
+      <h2>Our Featured Products</h2>
+      <p>
+        Discover our exclusive collection of Drip Heads merchandise—designed to
+        elevate your style and celebrate creativity. Each product features
+        high‑quality materials and unique designs inspired by the Drip Heads art.
+      </p>
+      <div class="product-grid">
+        <div class="product">
+          <img src="./product-1.jpg" alt="Product 1" />
+          <h3>Product 1</h3>
+          <p>Stylish design with premium feel.</p>
+        </div>
+        <div class="product">
+          <img src="./product-2.jpg" alt="Product 2" />
+          <h3>Product 2</h3>
+          <p>Comfort meets fashion—perfect for everyday wear.</p>
+        </div>
+        <div class="product">
+          <img src="./product-3.jpg" alt="Product 3" />
+          <h3>Product 3</h3>
+          <p>Limited edition art tee featuring our signature drip.</p>
+        </div>
+        <div class="product">
+          <img src="./product-4.jpg" alt="Product 4" />
+          <h3>Product 4</h3>
+          <p>Your go‑to accessory for a bold statement.</p>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      &copy; 2025 Drip Heads. All rights reserved.
+    </footer>
+  </body>
+</html>
+</p>
 </body>
 </html>
