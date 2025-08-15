@@ -1,29 +1,36 @@
 <!DOCTYPE html>
-<html>
-<head><title>DripHeads Placeholder</title></head>
-<body>
-<p><!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Drip Heads</title>
+    <!-- Include a modern, vibrant Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
     <style>
+      /* Global reset and base styles */
       body {
         margin: 0;
-        font-family: Arial, Helvetica, sans-serif;
+        font-family: "Poppins", sans-serif;
+        background-color: #f5f2ff;
         color: #333;
         line-height: 1.6;
       }
+
+      /* Header styling */
       header {
         background-color: #fff;
-        border-bottom: 1px solid #eee;
+        border-bottom: 1px solid #e5e5fa;
         padding: 1rem;
         text-align: center;
       }
       header img {
         height: 50px;
       }
+
+      /* Hero section with gradient overlay and animation */
       .hero {
         position: relative;
         width: 100%;
@@ -34,65 +41,135 @@
         justify-content: center;
         color: #fff;
         text-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
+        overflow: hidden;
+      }
+      .hero::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(135deg, #9c88ff 0%, #f8a5c2 50%, #f5cd79 100%);
+        opacity: 0.6;
+        z-index: 0;
       }
       .hero h1 {
-        font-size: 2.5rem;
+        position: relative;
+        font-size: 3rem;
         margin: 0;
+        animation: fadeUp 1s ease forwards;
+        opacity: 0;
       }
+
+      /* Main content */
       .content {
-        max-width: 900px;
-        margin: 2rem auto;
+        max-width: 1000px;
+        margin: 3rem auto;
         padding: 0 1rem;
       }
+
+      /* Product grid and card styling */
       .product-grid {
         display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-        gap: 1rem;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 1.5rem;
       }
       .product {
-        border: 1px solid #ddd;
-        border-radius: 8px;
-        overflow: hidden;
+        background-color: #fff;
+        border-radius: 12px;
+        padding: 1.5rem;
         text-align: center;
-        padding: 1rem;
-        background-color: #fafafa;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        opacity: 0;
+        animation: fadeUp 1s ease forwards;
+      }
+      /* Delay animations for sequential reveal */
+      .product:nth-child(1) { animation-delay: 0.2s; }
+      .product:nth-child(2) { animation-delay: 0.4s; }
+      .product:nth-child(3) { animation-delay: 0.6s; }
+      .product:nth-child(4) { animation-delay: 0.8s; }
+
+      .product:hover {
+        transform: translateY(-6px) scale(1.03);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
       }
       .product img {
         width: 100%;
-        height: 200px;
+        height: 180px;
         object-fit: cover;
-        border-radius: 6px;
+        border-radius: 8px;
+        margin-bottom: 1rem;
       }
+      .product h3 {
+        font-size: 1.2rem;
+        margin: 0.5rem 0;
+        color: #6c5ce7;
+      }
+      .product p {
+        margin: 0.5rem 0 1rem;
+        font-size: 0.9rem;
+      }
+      .product-features {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        font-size: 0.85rem;
+      }
+      .product-features li {
+        margin: 0.2rem 0;
+        color: #555;
+      }
+
+      /* Footer styling */
       footer {
-        margin-top: 2rem;
+        margin-top: 4rem;
         padding: 2rem 1rem;
-        background-color: #f2f2f2;
+        background-color: #f3ecff;
         text-align: center;
         font-size: 0.9rem;
         color: #666;
       }
+
+      /* Animations */
+      @keyframes fadeUp {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      /* Responsive adjustments */
       @media (max-width: 600px) {
         .hero {
-          height: 40vh;
+          height: 45vh;
         }
         .hero h1 {
-          font-size: 1.8rem;
+          font-size: 2rem;
         }
         .product img {
-          height: 150px;
+          height: 140px;
         }
       }
     </style>
   </head>
   <body>
+    <!-- Header with logo placeholder (replace with actual logo if needed) -->
     <header>
       <img src="./logo-placeholder.png" alt="Drip Heads Logo" />
     </header>
 
+    <!-- Hero section with eye-catching headline -->
     <section class="hero">
       <h1>Welcome to Drip Heads</h1>
     </section>
 
+    <!-- Main content section: introduction and product gallery -->
     <main class="content">
       <h2>Our Featured Products</h2>
       <p>
@@ -101,34 +178,53 @@
         high‑quality materials and unique designs inspired by the Drip Heads art.
       </p>
       <div class="product-grid">
+        <!-- Product cards with features lists -->
         <div class="product">
           <img src="./product-1.jpg" alt="Product 1" />
           <h3>Product 1</h3>
           <p>Stylish design with premium feel.</p>
+          <ul class="product-features">
+            <li>Durable cotton</li>
+            <li>Vibrant colours</li>
+            <li>Unisex fit</li>
+          </ul>
         </div>
         <div class="product">
           <img src="./product-2.jpg" alt="Product 2" />
           <h3>Product 2</h3>
           <p>Comfort meets fashion—perfect for everyday wear.</p>
+          <ul class="product-features">
+            <li>Soft fabric</li>
+            <li>Sustainable materials</li>
+            <li>Available in multiple sizes</li>
+          </ul>
         </div>
         <div class="product">
           <img src="./product-3.jpg" alt="Product 3" />
           <h3>Product 3</h3>
           <p>Limited edition art tee featuring our signature drip.</p>
+          <ul class="product-features">
+            <li>Unique art print</li>
+            <li>Breathable fabric</li>
+            <li>Limited edition release</li>
+          </ul>
         </div>
         <div class="product">
           <img src="./product-4.jpg" alt="Product 4" />
           <h3>Product 4</h3>
           <p>Your go‑to accessory for a bold statement.</p>
+          <ul class="product-features">
+            <li>Adjustable strap</li>
+            <li>One size fits all</li>
+            <li>Lightweight design</li>
+          </ul>
         </div>
       </div>
     </main>
 
+    <!-- Footer section -->
     <footer>
       &copy; 2025 Drip Heads. All rights reserved.
     </footer>
   </body>
-</html>
-</p>
-</body>
 </html>
